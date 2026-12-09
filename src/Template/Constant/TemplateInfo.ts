@@ -7,6 +7,6 @@
  */
 
 export class TemplateInfo {
-    static readonly VERSION = '26.0.93' as const;
-    static readonly VERSION_BUILD_DATE_TIME = 'December 7 2026 15:38:58 MST' as const;
+    static readonly VERSION = '26.0.94' as const;
+    static readonly VERSION_BUILD_DATE_TIME = 'December 8 2026 17:56:26 MST' as const;
 }
