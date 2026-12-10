@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/project-template-ts/compare/v26.0.94...26.x)
+## [Unreleased](https://github.com/valkyrjaio/project-template-ts/compare/v26.0.95...26.x)
+
+## [v26.0.95](https://github.com/valkyrjaio/project-template-ts/compare/v26.0.94...v26.0.95) - 2026-12-09
+
+* [Workflow] ci: Update .github workflow refs to v26.26.9 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-ts/pull/322
+* [Dependency] build: Update npm dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-ts/pull/321
 
 ## [v26.0.94](https://github.com/valkyrjaio/project-template-ts/compare/v26.0.93...v26.0.94) - 2026-12-08
 
